@@ -77,7 +77,7 @@ async def on_voice_state_update(member, before, after):
     if not joined_target_channel:
         return
 
-    exempt_role_ids = [1540752828107194399, 1475415200856539147]
+    exempt_role_ids = [1540752828107194399, 1579752843500458024] 
     has_exempt_role = any(role.id in exempt_role_ids for role in member.roles)
 
     is_target_user = (member.id == TARGET_ID)
